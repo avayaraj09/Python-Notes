@@ -32,12 +32,15 @@
 
 """Another example"""
 
-# food = input("Enter your favorite food (<q to quit>): ")
+# food = input("Enter the food you like (q to quit): ")
 
 # while food != "q":          # while not food == "q"
-#     print(f"You like {food}")
-#     food = input("Enter another favorite food (<q to quit>): ")
-# print("Goodbye!")
+#   while food == "":
+#     print("Kindly enter the name.")
+#     food = input("Enter the food you like (q to quit): ")
+#   print(f"You like {food}.")
+#   food = input("Enter the food you like (q to quit): ")
+# print("Good Bye!")
 
 
 """Another example"""
