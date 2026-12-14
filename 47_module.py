@@ -13,10 +13,10 @@
 # print(pi)
 
 """Importing your own module"""
-import zzz
+import example
 
-print(zzz.pi)
-print(zzz.square(5))
-print(zzz.cube(3))
-print(zzz.circumference(4))
-print(zzz.area(4))
+print(example.pi)
+print(example.square(5))
+print(example.cube(3))
+print(example.circumference(4))
+print(example.area(4))

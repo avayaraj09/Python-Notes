@@ -48,22 +48,22 @@ def main():
         print("2. Deposit")
         print("3. Withdraw")
         print("4. Exit")
-    print("**********************************")
-    choice = input("Enter your choice (1-4): ")
-    print("**********************************")
+        print("**********************************")
+        choice = input("Enter your choice (1-4): ")
+        print("**********************************")
 
-    if choice == "1":
-        show_balance(balance)
-    elif choice == "2":
-        balance +=deposit()
-    elif choice == "3":
-        balance -= withdraw(balance)
-    elif choice == "4":
-        is_running = False
-    else:
-        print("**********************************")
-        print("Invalid choice. Please try again.")
-        print("**********************************")
+        if choice == "1":
+            show_balance(balance)
+        elif choice == "2":
+            balance +=deposit()
+        elif choice == "3":
+            balance -= withdraw(balance)
+        elif choice == "4":
+            is_running = False
+        else:
+            print("**********************************")
+            print("Invalid choice. Please try again.")
+            print("**********************************")
     print("**********************************")
     print("   Thank you!. Have a great day!  ")
     print("**********************************")

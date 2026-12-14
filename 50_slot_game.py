@@ -27,15 +27,15 @@ def get_payout(row, bet):
     return 0
 
 def main():
-    balance = 100
-
     print("*************************")
-    print(" Welcome to Python Slots ")
+    print("Welcome to Python Slots  ")
     print("Symbols: 🍒 🍉 🍋 🔔 ⭐")
     print("*************************")
 
+    balance = int(input("Enter the deposit money: "))
+
     while balance > 0:
-        print(f"Current Balance: ${balance:.2f}")
+        print(f"Current Balance: Rs {balance:.2f}")
 
         bet = input("Place your bet amount: ")
 
@@ -62,7 +62,7 @@ def main():
         payout = get_payout(row, bet)
 
         if payout > 0:
-            print(f"You won: ${payout}.")
+            print(f"You won: Rs {payout}.")
         else:
             print("Sorry you lost this round.")
 
@@ -74,7 +74,7 @@ def main():
             break
     
     print("*********************************************")
-    print(f"Game Over! Your final balance is ${balance}.")
+    print(f"Game Over! Your final balance is Rs {balance}.")
     print("*********************************************")
 
 

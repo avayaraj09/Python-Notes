@@ -1,4 +1,6 @@
-"""This file was created by me to demonstrate how to create your own module and import it into another file i.e 47_module.py"""
+"""This file was created to demonstrate
+ how to create your own module and 
+ import it into another file i.e 47_module.py"""
 
 pi = 3.14159
 
