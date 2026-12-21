@@ -1,4 +1,4 @@
-# Words for Hnagman Game
+# Words for Hangman Game used in 52_hangman_game.py
 
 words = (# Animals
         "elephant", "tiger", "monkey", "giraffe", "kangaroo",
