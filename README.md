@@ -100,7 +100,6 @@ Here are some of the practical projects included in this repository.
 - **GUI Framework:** PyQt5
 - **Editor:** Visual Studio Code
 - **Version Control:** Git
-- **Repository Hosting:** GitHub
 
 ## 🎯 Learning Goals
 
@@ -119,4 +118,3 @@ I'm using it to document what I learn, practice new concepts, experiment with di
 
 ---
 
-**Learning by doing, one program at a time!** 🚀
