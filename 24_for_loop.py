@@ -1,5 +1,17 @@
 """For loop = execute a block of code a specific number of times"""
 
+
+# name = "Demo"
+# for i in name:
+#     print(i)
+
+# colors = ["Red", "Green", "Yellow"]
+# for color in colors:
+#     print(color)
+#     for i in color:
+#         print(i)
+
+
 """Example 1: Print numbers from 1 to 10"""
 
 # for counter in range(1, 11):   # range(start, stop)  # stops at 10  # counter can be named anything
@@ -28,10 +40,10 @@
 
 """Example 5"""
 
-for x in range(1,11):
-    if x == 5:
-        print("Skipping 5")
-        # break         # if used break, it will exit the loop
-        continue   # skip the rest of the code in the loop and move to the next iteration   
-    else:
-        print(x)
+# for x in range(1,11):
+#     if x == 5:
+#         print("Skipping 5")
+#         # break         # if used break, it will exit the loop
+#         continue   # skip the rest of the code in the loop and move to the next iteration   
+#     else:
+#         print(x)

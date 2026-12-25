@@ -48,8 +48,39 @@
 
 """Example 5  Using Booleans with IF else statements"""   
 
-online = False
-if online:
-    print("You are online.")
+# online = False
+# if online:
+#     print("You are online.")
+# else:
+#     print("You are offline.")
+
+
+"""Example 6 Nested If Else"""
+
+# num = int(input("Enter a number: "))
+# if num < 0:
+#     print("Your number is negative")
+# elif num > 0:
+#     if num <= 10:
+#         print("Your number is between 1 and 10.")
+#     elif num > 10 and num <=20:
+#         print("Your number is between 11 and 20.")
+#     else:
+#         print("Your number is greater than 20.")
+# else:
+#     print("Your number is zero.")
+
+
+"""Greeting program based on time"""
+import time
+
+time_stamp = int(time.strftime("%H"))
+
+if 0 <= time_stamp < 12:
+    print("Good Morning!")
+elif 12 <= time_stamp < 17:
+    print("Good Afternoon!")
 else:
-    print("You are offline.")
+    print("Good Evening!")
+
+print(f"Current Time is {time.strftime('%H:%M:%S')}")
