@@ -1,6 +1,7 @@
 # if = Do something if a condition is true
 # else = Do something else
 
+
 """Example 1"""
 
 # age = int(input("Enter your age: "))
@@ -14,6 +15,7 @@
 # else:
 #     print("You are a minor.")
 
+
 """Example 2"""
 
 # response = input("Would you like dessert? (Y/N): ")
@@ -22,6 +24,7 @@
 #     print("Here is your dessert!")
 # else:
 #     print("No dessert for you.")
+
 
 """Example 3"""
 
@@ -32,6 +35,7 @@
 # else:
 #     print(f"Hello {name}!")
 
+
 """Example 4  Using Booleans with IF else statements"""
 
 # for_sale = True
@@ -40,6 +44,7 @@
 #     print("This item is for sale.")
 # else:
 #     print("This item is not for sale.")
+
 
 """Example 5  Using Booleans with IF else statements"""   
 

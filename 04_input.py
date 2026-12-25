@@ -1,4 +1,4 @@
-# Function that is used to take data from user
+# Input = Function that is used to take data from user
 #       Returns data as string
 
 name = input("What is your name?:")

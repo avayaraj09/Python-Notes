@@ -4,6 +4,9 @@
 
 """Example:"""
 
+fruit = "Mango"
+print(fruit[-4:-2])
+
 credit_card_number = "1234 5678 9012 3456"
 
 # first_digit = credit_card_number[0]
