@@ -72,15 +72,16 @@
 
 
 """Greeting program based on time"""
+name = input("Enter your name: ")
 import time
+t = time.strftime('%H:%M:%S')
+hour = int(time.strftime("%H"))
 
-time_stamp = int(time.strftime("%H"))
-
-if 0 <= time_stamp < 12:
-    print("Good Morning!")
-elif 12 <= time_stamp < 17:
-    print("Good Afternoon!")
+if 0 <= hour < 12:
+    print(f"Good Morning! {name}")
+elif 12 <= hour < 17:
+    print(f"Good Afternoon! {name}")
 else:
-    print("Good Evening!")
+    print(f"Good Night! {name}")
 
-print(f"Current Time is {time.strftime('%H:%M:%S')}")
+print(f"Current Time is {t}")

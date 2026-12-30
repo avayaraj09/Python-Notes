@@ -47,3 +47,36 @@
 #         continue   # skip the rest of the code in the loop and move to the next iteration   
 #     else:
 #         print(x)
+
+
+"""
+
+Using else with loops
+
+"""
+
+# for i in range(6):
+#     print(i)
+#     # if i == 4:    
+#     #     break     # break will close the loop completely
+# else:
+#     print("No i")
+
+
+for x in range(5):
+    print("iteration no {} in forloop".format(x+1) )
+else:
+    print("else block in loop" )
+print("Out of loop" )
+
+
+# i = 0
+# while i < 7:
+#     print(i)
+#     i += 1
+#     if i == 4:
+#         break
+# else:
+#     print("No i")
+
+# print("Out of the loop.")

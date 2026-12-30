@@ -8,6 +8,7 @@ capitals = {"Nepal": "Kathmandu",
 # print(dir(capitals))    # print different attributes that can be used
 # print(help(capitals))   # print description of each attributes
 
+# print(capitals["USA"]) # returns the value assosated with key if key is absent then throws error
 # print(capitals.get("USA")) # returns the value assosated with key
 # print(capitals.get("Japan")) # returns the value "None"
 
@@ -17,7 +18,7 @@ capitals = {"Nepal": "Kathmandu",
 # else:
 #     print("This Capital doesnot exist.")
 
-"Add or Upaste new pair in dictionary"
+"Add or Update new pair in dictionary"
 
 # capitals.update({"Germany": "Berlin"})
 # capitals.update({"USA": "Detroit"})
